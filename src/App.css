@@ -1,0 +1,38 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+}
+
+.container {
+  max-width: 400px;
+  margin: 60px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+.buttons button {
+  margin: 10px 5px;
+  padding: 10px 20px;
+  border: none;
+  background: #198754;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.buttons button:last-child {
+  background: #dc3545;
+}
+
+.result {
+  margin-top: 20px;
+}
